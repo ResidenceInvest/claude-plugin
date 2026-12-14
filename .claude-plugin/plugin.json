@@ -1,0 +1,16 @@
+{
+  "name": "residenceinvest",
+  "version": "2.0.0",
+  "description": "Compare international developments, read market guides, manage saved projects and alerts, and prepare inquiries for review on ResidenceInvest.",
+  "author": {
+    "name": "ResidenceInvest",
+    "url": "https://residenceinvest.com"
+  },
+  "homepage": "https://residenceinvest.com",
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://residenceinvest.com/privacy",
+  "termsOfServiceUrl": "https://residenceinvest.com/terms",
+  "repository": "https://github.com/ResidenceInvest/claude-plugin",
+  "supportUrl": "https://residenceinvest.com/contact",
+  "documentationUrl": "https://residenceinvest.com/integrations"
+}
