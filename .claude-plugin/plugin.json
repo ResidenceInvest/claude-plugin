@@ -1,9 +1,9 @@
 {
   "name": "residenceinvest",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Compare international developments, read market guides, manage saved projects and alerts, and prepare inquiries for review on ResidenceInvest.",
   "author": {
-    "name": "ResidenceInvest",
+    "name": "Predictive Foundry",
     "url": "https://residenceinvest.com"
   },
   "homepage": "https://residenceinvest.com",
@@ -12,5 +12,6 @@
   "termsOfServiceUrl": "https://residenceinvest.com/terms",
   "repository": "https://github.com/ResidenceInvest/claude-plugin",
   "supportUrl": "https://residenceinvest.com/contact",
-  "documentationUrl": "https://residenceinvest.com/integrations"
+  "documentationUrl": "https://residenceinvest.com/integrations",
+  "displayName": "ResidenceInvest"
 }
