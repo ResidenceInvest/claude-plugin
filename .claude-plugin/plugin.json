@@ -1,9 +1,9 @@
 {
   "name": "residenceinvest",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Compare international developments, read market guides, manage saved projects and alerts, and prepare inquiries for review on ResidenceInvest.",
   "author": {
-    "name": "Predictive Foundry",
+    "name": "PredictiveFoundry",
     "url": "https://residenceinvest.com"
   },
   "homepage": "https://residenceinvest.com",
